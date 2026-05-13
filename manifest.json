@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Recon BB",
+  "version": "1.0",
+  "description": "Automate recon BB",
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "permissions": ["tabs"]
+}
